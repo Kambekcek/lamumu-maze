@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lamumu Maze | Mini Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="brand">
+        <div class="logo">🐮</div>
+        <h1 class="title">Lamumu Maze</h1>
+      </header>
+
+      <main>
+        <section id="start-screen" class="screen">
+          <h2>Enter your name and start</h2>
+          <div class="input-row">
+            <input id="player-name" type="text" placeholder="Your name (e.g., MooMoo)" maxlength="24" />
+            <button id="btn-start" class="primary">Start</button>
+          </div>
+          <div id="start-error" class="error hidden"></div>
+          <div class="level-row">
+            <label for="level-select">Level:</label>
+            <select id="level-select">
+              <option value="1">1 (Easy)</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+              <option value="10">10 (Hard)</option>
+            </select>
+          </div>
+          <div class="hint">Name is required.</div>
+          <section class="howto">
+            <h3>How to Play</h3>
+            <ul>
+              <li>Use W A S D or Arrow Keys to move the cow 🐮.</li>
+              <li>Find and reach the exit tile 🚪 as fast as you can.</li>
+              <li>Levels get bigger and more tangled as you increase the level.</li>
+            </ul>
+          </section>
+        </section>
+
+        <section id="game-screen" class="screen hidden">
+          <div class="hud">
+            <div class="badge" id="hud-name">🐮 Nameless Cow</div>
+            <div class="badge" id="hud-level">Lv1</div>
+            <div class="timer" id="hud-timer">00:00.000</div>
+            <div class="controls">
+              <button id="btn-restart" class="ghost">Restart</button>
+              <button id="btn-to-menu" class="ghost">Main Menu</button>
+            </div>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="game-canvas" width="504" height="504"></canvas>
+          </div>
+          <div class="wasd-hint">Move with W A S D (or arrow keys). Find the exit: 🚪</div>
+        </section>
+
+        <section id="win-screen" class="screen hidden">
+          <a id="gmoo-link" class="gmoo" href="https://twitter.com/lamumudotxyz" target="_blank" rel="noopener">gMoo! 🎉</a>
+          <p id="win-message">Congrats! You finished the maze.</p>
+          <div class="actions">
+            <button id="btn-play-again" class="primary">Play Again</button>
+            <button id="btn-next-level" class="primary">Next Level ▶</button>
+            <button id="btn-back-home" class="ghost">Main Menu</button>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">Made by <a href="https://twitter.com/0xkambekcek" target="_blank" rel="noopener">kambekcek</a> • <a id="footer-gmoo" href="https://twitter.com/lamumudotxyz" target="_blank" rel="noopener">gMoo 🐮</a></footer>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+  </html>
+
+
